@@ -1,3 +1,17 @@
+## 1.0.5 - 2026-11-23
+
+- FiveManage: newer upload endpoint tried when the first fails
+- FiveManage: console prints the reason when the upload fails
+- Failed photo uploads print the reason in the F8 console
+- Photo links saved on localhost are cleared once at start
+
+### Changed files
+
+fxmanifest.lua: version 1.0.5
+server/main.lua: FiveManage fallback, localhost photo cleanup
+shared/constants.lua: FiveManage fallback endpoint
+web/dist/: rebuilt
+
 ## 1.0.4 - 2026-11-20
 
 - Dirt spots and robot vacuum work in MLO houses
