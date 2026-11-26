@@ -1,3 +1,22 @@
+## 3.23 - 2026-11-26
+
+- Bank: in-phone bank payments show in Bank history
+- Bank: new AddBankHistory server export for other resources
+- Bank: balance updates live on ESX and QBCore money changes
+- Settings: microphone selection, used for calls and video
+
+### Changed files
+
+fxmanifest.lua: version 3.23
+server/defaults/bank.lua: AddBankHistory export
+client/defaults/bank.lua: history refresh
+modules/framework/esx/client.lua, qb/client.lua: balance
+server/billing.lua, crypto.lua, mbox.lua, nexgo.lua
+server/restaurant.lua, selly.lua, trove.lua, valet.lua
+server/defaults/jobby.lua, server/socials/pick.lua
+locales/*.json: microphone texts
+html/: rebuilt
+
 ## 3.22 - 2026-11-18
 
 - Hive: channel messages reach other members live again
