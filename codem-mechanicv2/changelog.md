@@ -1,3 +1,20 @@
+## 2.1.3 - 2026-11-26
+
+- Shops, garages and stashes now build when the list loads late
+- Stance: every-frame wheel fix only on vehicles that drift
+- Repair kits: new parts flag puts doors, hood, trunk back on
+- Full repair kit has parts on by default
+
+### Changed files
+
+fxmanifest.lua: version 2.1.3
+client/admin/cl_admin.lua: shop sync retry
+modules/garage, shop, stash client.lua: wait for shops
+client/cl_policenitro.lua, client/cl_repair.lua
+client/cl_ride.lua: stance drift check
+modules/editable/client.lua: parts repair
+config/config.lua: parts in the full repair kit
+
 ## 2.1.2 - 2026-10-23
 
 - Fixed stance wheels flickering while driving
