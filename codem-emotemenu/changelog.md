@@ -1,3 +1,17 @@
+## 1.0.6 - 2026-11-29
+
+- Networked props spawn at most once per second on emote spam
+- Cancelled prop models and anim dicts are released at once
+- Hand prop models are released on timeout
+- Looped particle effects no longer left behind on fast changes
+- No "prop model missing" line for cancelled props
+
+### Changed files
+
+fxmanifest.lua: version 1.0.6
+client/props.lua, client/play.lua
+client/ptfx.lua, client/handprop.lua
+
 ## 1.0.5 - 2026-11-09
 
 - /animpos works on seats: 50 cm sideways, 30 cm height, 90 deg
