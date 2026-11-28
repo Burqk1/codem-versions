@@ -1,3 +1,20 @@
+## 1.4 - 2026-11-28
+
+- Per-player and server limits for boards and hung photos
+- /clearframes removes a player's photos and boards (admin)
+- /clearframesnear removes photos and boards around you
+- /frameowner shows who owns the nearest photo or board
+- Admins can take down anyone's photo or board
+- New Config.Admin: ACE permissions and command names
+
+### Changed files
+
+fxmanifest.lua: version 1.4
+server/admin.lua: new
+server/board.lua, server/frame.lua: limits, admin removal
+config/Config.lua: limits, Config.Admin
+config/locales/*.lua: new texts
+
 ## 1.3 - 2026-09-29
 
 - Fixed ox_inventory shops refusing to sell the Polaroid Camera, Polaroid Photo, Photo Album and Photo Board - the item exports rejected the purchase instead of only handling use
