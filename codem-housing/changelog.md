@@ -1,3 +1,20 @@
+## 1.0.7 - 2026-11-30
+
+- Includes the changes of 1.0.6
+- House sale listings are unfurnished unless marked furnished
+- Furniture thumbnails from mapeditor-images, warning if missing
+- Furniture preview no longer left behind on fast clicks
+- Catalog thumbnails are saved as soon as they are taken
+- Console prints the photo address and saved photo links
+
+### Changed files
+
+fxmanifest.lua: version 1.0.7
+client/decorate.lua, server/main.lua
+config/furniture.lua: thumbnail comment
+installation/README.md, server.cfg: mapeditor-images
+web/dist/: rebuilt
+
 ## 1.0.5 - 2026-11-23
 
 - FiveManage: newer upload endpoint tried when the first fails
