@@ -1,3 +1,12 @@
+## 1.0.7 - 2026-11-30
+
+- Bruteforce: rows close up when a column has more than 5 codes
+
+### Changed files
+
+fxmanifest.lua: version 1.0.7
+web/build/: rebuilt
+
 ## 1.0.6 - 2026-11-14
 
 - /setrank sets an operator's rank (admin only)
