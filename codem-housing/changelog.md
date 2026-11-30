@@ -2,7 +2,7 @@
 
 - Includes the changes of 1.0.6
 - House sale listings are unfurnished unless marked furnished
-- Furniture thumbnails from mapeditor-images, warning if missing
+- Furniture thumbnails from mapeditor-images, warns if missing
 - Furniture preview no longer left behind on fast clicks
 - Catalog thumbnails are saved as soon as they are taken
 - Console prints the photo address and saved photo links
