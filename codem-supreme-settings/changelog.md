@@ -1,3 +1,20 @@
+## 1.1.4 - 2026-12-16
+
+- Includes the changes of 1.1.3
+- Key bindings: F13-F24 and keyboard layout characters
+- Key bindings: clearing a key keeps it on other commands
+- Key bindings: cleared primary keys no longer get the default
+- Key bindings: a wrong command pick is asked again
+- New Config.MapUseGameLegend for FiveM Enhanced servers
+
+### Changed files
+
+fxmanifest.lua: version 1.1.4
+client/client.lua: key bindings, map legend option
+config.lua: Config.MapUseGameLegend
+locales/en.json, locales/tr.json: wrongPick text
+html: rebuilt
+
 ## 1.1.2 - 2026-11-16
 
 - Background blur switch also turns off GTA's screen blur
