@@ -1,3 +1,22 @@
+## 2.1.2 - 2026-12-16
+
+- Includes the changes of 2.1.0 and 2.1.1
+- Web panel is back: use the MDT from a browser
+- Web panel setup with web-panel/start.bat, admin page
+- Web panel connection closed until it has its own secret
+- Fix: CCTV interiors stay loaded while the view is open
+- Fix: medical notes formatting on tablet and web panel
+
+### Changed files
+
+fxmanifest.lua: version 2.1.2
+client/Police/CctvView.lua: interior and area loading
+server/utils/webpanel.lua, webpanel_map.json: panel bridge
+server/Police/Main.lua: web panel page only when set up
+server/Police/WebCredentials.lua: same check
+web-panel/: browser panel, start.bat, setup.mjs, README.md
+ui/dist: rebuilt
+
 ## 2.0.9 - 2026-11-09
 
 - Box target zones for lockers, labs and shop points
