@@ -1,3 +1,13 @@
+## 1.8 - 2026-12-16
+
+- Fix: freemode model is set only once the player is active
+- Fix: clothing is not applied to a ped that does not exist
+
+### Changed files
+
+fxmanifest.lua: version 1.8
+client/appearance.lua: player active and ped checks
+
 ## 1.7 - 2026-11-23
 
 - New admin command: /logout_player <id>
