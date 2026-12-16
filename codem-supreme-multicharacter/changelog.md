@@ -1,3 +1,17 @@
+## 1.7 - 2026-11-23
+
+- New admin command: /logout_player <id>
+- It sends a player back to character selection
+- Rename or disable it with Config.Logout.adminCommand
+- Fix: qb clothing format loads with codem-appearance
+
+### Changed files
+
+fxmanifest.lua: version 1.7
+config/config.lua: Config.Logout.adminCommand
+server/main.lua: logout command
+client/appearance.lua: codem-appearance support
+
 ## 1.6 - 2026-10-16
 
 - Version checker added, the console tells you when an update is out
