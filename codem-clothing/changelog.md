@@ -1,3 +1,14 @@
+## 1.1.6 - 2026-12-21
+
+- Fix: randomize picks only pieces that are not blacklisted
+- Fix: hair style and texture follow the blacklist on randomize
+- Piece counter counts only the open pieces with a blacklist
+
+### Changed files
+
+fxmanifest.lua: version 1.1.6
+html: rebuilt
+
 ## 1.1.5 - 2026-11-02
 
 - New: shop warehouse, owners order stock for the rails
