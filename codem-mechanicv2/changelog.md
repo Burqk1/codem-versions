@@ -1,3 +1,20 @@
+## 2.1.4 - 2026-12-21
+
+- Fix: game crash with stance on bikes and trikes
+- Fix: stance no longer lands on a reused vehicle handle
+- Fix: only configured engine sounds are played
+- Fix: boost trail on add-on cars without the exhaust bone
+- Fix: backfire no longer forces mod kit 0 on add-on cars
+- Backfire pops relayed at most once every 80 ms per driver
+
+### Changed files
+
+fxmanifest.lua: version 2.1.4
+client/cl_ride.lua: four-wheel check, checked values
+client/cl_tuner.lua: engine sound list, four-wheel check
+client/cl_boost.lua, client/cl_popbang.lua: add-on cars
+server/sv_popbang.lua: pop limit
+
 ## 2.1.3 - 2026-11-26
 
 - Shops, garages and stashes now build when the list loads late
