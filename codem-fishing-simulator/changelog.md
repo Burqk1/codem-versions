@@ -1,3 +1,14 @@
+## 1.0.9 - 2026-12-21
+
+- Fix: drowning with oxygen left in the scuba tank
+- Fix: scuba tank and mask move to the new ped after a swap
+- Taking the gear off restores normal drowning
+
+### Changed files
+
+fxmanifest.lua: version 1.0.9
+client/dives.lua: scuba breathing and props
+
 ## 1.0.8 - 2026-11-08
 
 - Fix: scuba tank and mask move to the new ped on ped change
