@@ -1,3 +1,13 @@
+## 1.0.4 - 2026-12-21
+
+- Fix: fuel type of owned vehicles saved reliably
+- Ownership read from player_vehicles or owned_vehicles
+
+### Changed files
+
+fxmanifest.lua: version 1.0.4
+server/fuel.lua: owned vehicle check
+
 ## 1.0.3 - 2026-11-13
 
 - Fix: F8 error on pumps without a jerry can set down
