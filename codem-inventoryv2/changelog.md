@@ -1,3 +1,16 @@
+## 2.49.2 - 2026-12-21
+
+- Fix: worn garment no longer lost with full pockets or weight
+- Fix: a garment taken off that does not fit is dropped at feet
+- Fix: clothing items work with codem-lib without IsBlocked
+
+### Changed files
+
+fxmanifest.lua: version 2.49.2
+clothingitems/server/catalog.lua: wear slot, drop at feet
+clothingitems/server/main.lua: same rules on sync
+clothingitems/client/main.lua: older codem-lib
+
 ## 2.49.1 - 2026-11-12
 
 - Fix: putting a weapon away no longer runs twice (spam)
