@@ -1,3 +1,13 @@
+## 1.0.1 - 2026-12-22
+
+- Fix: script did not start on a fresh install
+- Fix: startup failed, index a nil value (field 'p')
+
+### Changed files
+
+fxmanifest.lua: version 1.0.1
+server/locksmith.lua: default locksmith setup
+
 ## 1.0.0 - 2026-11-14
 
 - First release: serial-numbered physical keys, key fob with lock, unlock, trunk, find car and panic, plus a vehicle control page
