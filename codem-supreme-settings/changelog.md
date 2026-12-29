@@ -1,3 +1,17 @@
+## 1.1.5 - 2026-12-29
+
+- New Config.BackgroundBlur: player choice, always on or off
+- New Config.RoundedCorners: player choice, always on or off
+- Fix: key bindings reported as not saved on slow clients
+- Fix: focused row of the main menu no longer cut off
+
+### Changed files
+
+fxmanifest.lua: version 1.1.5
+client/client.lua: forced options, key binding check
+config.lua: BackgroundBlur, RoundedCorners
+html: rebuilt
+
 ## 1.1.4 - 2026-12-16
 
 - Includes the changes of 1.1.3
